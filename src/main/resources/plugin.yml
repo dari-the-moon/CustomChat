@@ -1,0 +1,26 @@
+name: CustomChat
+version: '${version}'
+main: com.github.moormxi.customChat.CustomChatPlugin
+api-version: '1.21'
+depend: [LuckPerms]
+authors:
+  - moormxi
+  - Sxnsh1ne
+commands:
+  chat:
+    description: Основная команда управления чатом
+    usage: /<command> reload
+  chatcolor:
+    description: Открыть меню выбора цвета чата
+  message:
+    description: Отправить личное сообщение игроку
+    aliases:
+      - msg
+      - tell
+      - w
+      - pm
+      - m
+  reply:
+    description: Быстро ответить на последнее личное сообщение
+    aliases:
+      - r

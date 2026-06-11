@@ -1,0 +1,7 @@
+messages:
+  reload: "<green>Конфигурация чатов успешно перезагружена!"
+  no-permission: "<red>У вас недостаточно прав для выполнения этой команды."
+  no-chat-permission: "<red>У вас нет прав для отправки сообщений в чат <gold>%chat%</gold>."
+  usage: "<yellow>Используйте: <gold>/chat reload"
+  color-changed: "<green>Вы успешно изменили цвет сообщений в чате!"
+  color-no-perm: "<red>У вашей группы нет доступа к этому цвету."

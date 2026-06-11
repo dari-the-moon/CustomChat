@@ -1,0 +1,131 @@
+prefix: "<gradient:#FFAA00:#FF5555>[Chat]</gradient> <dark_gray>»</dark_gray> "
+
+default-chat: "local"
+
+# Настройка автоматических цветов для групп из LuckPerms
+# Сюда можно писать любые теги MiniMessage (цвета, HEX, градиенты)
+group-colors:
+  admin: "<red>"
+  moder: "<green>"
+  vip: "<gradient:#ffd200:#f7971e>" # Золотой градиент для VIP
+  default: "<white>"
+
+# НАСТРОЙКИ ЛИЧНЫХ СООБЩЕНИЙ
+private-messages:
+  send: "<gray>[Вы -> <gold><target></gold>] : <text>"
+  receive: "<gray>[<gold><sender></gold> -> Вы] : <text>"
+  spy: "<dark_gray>[SPY] [<yellow><sender></yellow> -> <yellow><target></yellow>] : <text>"
+
+# НАСТРОЙКА АНТИ-СПАМА
+anti-spam:
+  enabled: true
+  cooldown: 3.0 # Задержка в секундах
+  bypass-permission: "chat.bypass.cooldown"
+  message: "<red>Не флудите! Вы сможете написать следующее сообщение через <gold><time> сек.</gold>"
+
+  title: "<red><bold>ПОПРИДЕРЖИТЕ КОНЕЙ!</bold>"
+  subtitle: "<gray>Подождите еще <gold><time> сек.</gold>"
+
+  # Время отображения в тиках (20 тиков = 1 секунда)
+  time-fade-in: 5
+  time-stay: 40
+  time-fade-out: 5
+
+newbie-restriction:
+  enabled: true
+  required-time: 15 # Время в МИНУТАХ, которое нужно наиграть перед тем, как писать в чат
+  bypass-permission: "chat.bypass.newbie"
+  message: "<red>[Защита] Вы сможете писать в чат через <gold><time> мин.</gold> игры на сервере. Пожалуйста, освойтесь на спавне!"
+
+profanity-filter:
+  enabled: true
+  action: "BLOCK"
+  censor-char: "*"
+  bypass-permission: "chat.bypass.profanity"
+  blocked-message: "<red>[Фильтр] Ваше сообщение содержит запрещенные слова и не было отправлено!"
+
+  title: "<red><bold>ОБНАРУЖЕН МАТ!</bold>"
+  subtitle: "<gray>Пожалуйста, соблюдайте правила сервера."
+
+  # Время отображения в ТИКАХ (20 тиков = 1 секунда)
+  time-fade-in: 10
+  time-stay: 60
+  time-fade-out: 10
+
+  bad-words:
+    - "бабайка"
+    - "редиска"
+
+gui:
+  title: "<dark_gray>Выбор цвета чата"
+  size: 27 # Должно быть кратно (9, 18, 27, 36, 45, 54)
+  filler: "GRAY_STAINED_GLASS_PANE"
+
+  colors:
+    white:
+      slot: 10
+      material: "WHITE_WOOL"
+      name: "<white>Белый текст"
+      tag: "<white>"
+      permission: "chat.gui.color.white"
+    red:
+      slot: 11
+      material: "RED_WOOL"
+      name: "<red>Kрасный текст"
+      tag: "<red>"
+      permission: "chat.gui.color.red"
+    green:
+      slot: 12
+      material: "GREEN_WOOL"
+      name: "<green>Зеленый текст"
+      tag: "<green>"
+      permission: "chat.gui.color.green"
+    gold:
+      slot: 13
+      material: "ORANGE_WOOL"
+      name: "<gold>Золотой текст"
+      tag: "<gold>"
+      permission: "chat.gui.color.gold"
+    aqua:
+      slot: 14
+      material: "LIGHT_BLUE_WOOL"
+      name: "<aqua>Голубой текст"
+      tag: "<aqua>"
+      permission: "chat.gui.color.aqua"
+    vip_gradient:
+      slot: 15
+      material: "GOLD_BLOCK"
+      name: "<gradient:#ffd200:#f7971e>VIP Градиент"
+      tag: "<gradient:#ffd200:#f7971e>"
+      permission: "chat.gui.color.vip"
+    admin_gradient:
+      slot: 16
+      material: "NETHER_STAR"
+      name: "<gradient:#ff007f:#7f00ff>Магический градиент"
+      tag: "<gradient:#ff007f:#7f00ff>"
+      permission: "chat.gui.color.admin"
+    reset:
+      slot: 22
+      material: "BARRIER"
+      name: "<red><bold>Сбросить цвет"
+      tag: "reset"
+      permission: "chat.gui.use"
+chats:
+  local:
+    prefix: ""
+    permission: "chat.use.local"
+    local: true
+    radius: 100.0
+    format: "<gray>[L] <prefix><hover:show_text:'<yellow>Нажмите, чтобы написать в ЛС'><click:suggest_command:'/msg <player> '><gold><player></click></hover><suffix><gray>: <white><text>"
+
+  global:
+    prefix: "!"
+    permission: "chat.use.global"
+    local: false
+    format: "<dark_aqua>[G] <prefix><hover:show_text:'<aqua>Это глобальный чат сервера!'><gradient:#00cdac:#028090><player></gradient></hover><suffix><gray>: <aqua><text>"
+
+  admin:
+    prefix: "@"
+    permission: "chat.use.admin"
+    local: false
+    format: "<red>[ADMIN] <prefix><dark_red><player><suffix><gray>: <light_purple><text>"
